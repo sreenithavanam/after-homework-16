@@ -1,0 +1,4 @@
+def calculate_due(*,bill,paid):
+    return bill - paid
+remaining = calculate_due(bill = 100.00, paid = 85.25)
+print("Amount due:", remaining)
